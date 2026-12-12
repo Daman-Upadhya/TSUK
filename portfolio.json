@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "state": "fresh",
+    "generatedAt": "2026-12-12T09:03:01+05:30",
+    "today": "2026-12-12",
+    "buildId": "b4ab9f9f7619",
+    "logicHash": "49ec1cba3f7c",
+    "staleAfterHours": 20,
+    "locale": "en-IN",
+    "origin": "live"
+  },
+  "projects": [
+    {
+      "key": "CIVIL",
+      "title": "TSUK - CIVIL Works",
+      "client": "Tata Steel UK",
+      "order": 1000,
+      "state": "fresh",
+      "origin": "live",
+      "generatedAt": "2026-12-12T09:02:35+05:30",
+      "dataAsOf": "2026-12-12T09:02:35+05:30",
+      "tokenRejected": false,
+      "href": "./CIVIL/",
+      "health": {
+        "label": "Amber",
+        "tone": "warn",
+        "reason": "Total score 58.0 of 100"
+      },
+      "score": 58.0,
+      "scoreStatus": "Amber",
+      "ppcRunning": 76.2,
+      "ppcBasis": "committed",
+      "ppcPlanned": 84.0,
+      "activityDelayedPct": 13.1,
+      "tasks": 1118,
+      "delayed": 168,
+      "lastCommittedWeek": "2026-49",
+      "tradesBelowTarget": 4,
+      "projectStatus": "Started",
+      "lastWeekPpc": 57.1,
+      "lastWeekTone": "bad",
+      "lastWeek": "2026-49",
+      "ppcRunningTone": "warn",
+      "trades": 16,
+      "openConstraints": 9
+    }
+  ]
+}
